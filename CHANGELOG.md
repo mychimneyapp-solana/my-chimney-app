@@ -4,6 +4,7 @@ Everything that's live on [mychimney.xyz](https://mychimney.xyz), newest first. 
 
 ## 23 December 2026
 
+- **🎮 Games console:** put a pocket console, an arcade cabinet or a tabletop arcade in your room, pick a game, and visitors tap it to play right there. Five free games to choose from: Tobu Tobu Girl Deluxe, Libbet and the Magic Floor and µCity (Game Boy classics from the homebrew scene), plus 2048 and A Dark Room. On-screen buttons on phones, keyboard on computers. No ads, no accounts, and progress is saved on your device. Every game is used under its creators' own free licence, with full credits at [games.mychimney.xyz](https://games.mychimney.xyz).
 - **📸 Postcards:** one tap turns any room into a crisp 16:9 picture for X, with the room's name, country and wishes, plus "Make your own at mychimney.xyz". On phones the image goes straight into your post through the share sheet.
 - **📈 Wall ticker:** live prices on your wall. Show a token by contract address (Solana, Ethereum, Base, BNB Chain) and/or major coins: BTC, ETH, SOL, BNB, XRP, ADA, ZEC, DOGE and SHIB. Three styles: LED, stock board and neon. Token data from DexScreener, powered by CoinGecko. Not financial advice.
 - Ticker rules shown in the Room menu. A board never looks empty: if a token is hidden, BTC, ETH and SOL take its place.
