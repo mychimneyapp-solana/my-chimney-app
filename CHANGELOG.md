@@ -8,6 +8,8 @@ Everything that's live on [mychimney.xyz](https://mychimney.xyz), newest first. 
 - **🪵 Log Stacker:** CHIMNEY's second own game. Tap to drop each log on the pile; whatever hangs over the edge is sliced off, and three perfect drops in a row make the log longer again. Build the pile out of the fireplace, up the chimney, through the roof and into the night sky. One tap to play, upright or sideways, and your best pile is saved on your device. Room owners can now pick Chimney Pop or Log Stacker for their console.
 - Log Stacker: logs slide faster from the very first one, so the game gets going straight away.
 - **✨ Ember Flight:** CHIMNEY's third own game. Fly a little ember over the rooftops at night: tap to flutter up and slip between the brick chimneys and the rain clouds. Every chimney you pass scores a point. One tap to play, upright or sideways, and your best flight is saved on your device. Room owners now pick from three CHIMNEY games: Chimney Pop, Log Stacker and Ember Flight.
+- Ember Flight is quicker from the first chimney and speeds up a little more as you go.
+- Phones held upright: a menu button at the top of the page opens CHIMNEY WORLD, My rooms, How it works and Inside your room.
 
 ## 23 December 2026
 
