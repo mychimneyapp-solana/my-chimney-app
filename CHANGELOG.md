@@ -10,6 +10,7 @@ Everything that's live on [mychimney.xyz](https://mychimney.xyz), newest first. 
 - **✨ Ember Flight:** CHIMNEY's third own game. Fly a little ember over the rooftops at night: tap to flutter up and slip between the brick chimneys and the rain clouds. Every chimney you pass scores a point. One tap to play, upright or sideways, and your best flight is saved on your device. Room owners now pick from three CHIMNEY games: Chimney Pop, Log Stacker and Ember Flight.
 - Ember Flight is quicker from the first chimney and speeds up a little more as you go.
 - Phones held upright: a menu button at the top of the page opens CHIMNEY WORLD, My rooms, How it works and Inside your room.
+- Chimney Pop's level map and score bar now have CHIMNEY's night look, the same as the site and the other games.
 
 ## 23 December 2026
 
