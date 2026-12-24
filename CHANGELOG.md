@@ -6,6 +6,7 @@ Everything that's live on [mychimney.xyz](https://mychimney.xyz), newest first. 
 
 - **🔥 Chimney Pop:** CHIMNEY's own match-3 game is now on every games console. Match mugs, candles, cookies, plants, cushions and yarn across 45 levels in 15 chapters, with sparks, ember bursts and the magic chimney, plus soot to clean, boxes to break, cobwebs to clear and parcels to deliver. Play with your phone upright or sideways. Stars are saved on your device. It replaces the seven earlier games, and rooms that had picked one of them now play Chimney Pop.
 - **🪵 Log Stacker:** CHIMNEY's second own game. Tap to drop each log on the pile; whatever hangs over the edge is sliced off, and three perfect drops in a row make the log longer again. Build the pile out of the fireplace, up the chimney, through the roof and into the night sky. One tap to play, upright or sideways, and your best pile is saved on your device. Room owners can now pick Chimney Pop or Log Stacker for their console.
+- Log Stacker: logs slide faster from the very first one, so the game gets going straight away.
 
 ## 23 December 2026
 
