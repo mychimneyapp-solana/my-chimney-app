@@ -16,7 +16,7 @@ No sign-up. No app store. It works on phones, tablets and computers, and you can
 - **Share it:** every room gets its own public link. Visitors leave curated wishes and see the visitor count grow.
 - **📸 Postcards:** one tap turns your room into a 16:9 picture for X, with its name, country and wishes.
 - **📺 TV and 📻 radio:** put your favourite YouTube video or playlist on the TV, and a Spotify playlist on the radio.
-- **🎮 Games console:** add a console to your room and pick one of seven free games, from a retro fighting game to puzzles. Visitors tap it and play, right in your room.
+- **🎮 Games console:** add a console to your room and visitors play Chimney Pop, CHIMNEY's own match-3 game with 45 levels, right in your room.
 - **📈 Wall ticker:** live prices for a token, by contract address, and/or major coins (BTC, ETH, SOL, BNB, XRP, ADA, ZEC, DOGE, SHIB) on a LED, stock-board or neon wall ticker. Powered by DexScreener and CoinGecko. Not financial advice.
 - **🌍 CHIMNEY WORLD:** an opt-in, storybook-style world map of rooms.
 - **🎁 Gifts:** room owners can show crypto receiving addresses and an Amazon wishlist.

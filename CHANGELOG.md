@@ -2,6 +2,10 @@
 
 Everything that's live on [mychimney.xyz](https://mychimney.xyz), newest first. What's next is in the [roadmap](ROADMAP.md).
 
+## 24 December 2026
+
+- **🔥 Chimney Pop:** CHIMNEY's own match-3 game is now on every games console. Match mugs, candles, cookies, plants, cushions and yarn across 45 levels in 15 chapters, with sparks, ember bursts and the magic chimney, plus soot to clean, boxes to break, cobwebs to clear and parcels to deliver. Play with your phone upright or sideways. Stars are saved on your device. It replaces the seven earlier games, and rooms that had picked one of them now play Chimney Pop.
+
 ## 23 December 2026
 
 - **🎮 Games console:** put a pocket console, an arcade cabinet or a tabletop arcade in your room, pick a game, and visitors tap it to play right there. Five free games to choose from: Tobu Tobu Girl Deluxe, Libbet and the Magic Floor and µCity (Game Boy classics from the homebrew scene), plus 2048 and A Dark Room. On-screen buttons on phones, keyboard on computers. No ads, no accounts, and progress is saved on your device. Every game is used under its creators' own free licence, with full credits at [games.mychimney.xyz](https://games.mychimney.xyz).
